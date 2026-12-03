@@ -2,6 +2,6 @@
 
 I build software from Medellín.
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=enspdf&theme=0)](https://git-wrapped.com/profiles/enspdf)
+[![@enspdf's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=enspdf&theme=0)](https://git-wrapped.com/2026/enspdf)
 
 [LinkedIn](https://www.linkedin.com/in/sebastianhica/)
